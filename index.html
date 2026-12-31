@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Sergent: your ERP should set itself up</title>
+<meta name="description" content="Sergent’s AI agents set up your ERP around the way you work, and test it. Nothing goes live until a person approves.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="canonical" href="https://sergent.co/"><link rel="icon" type="image/png" href="favicon.png"><meta name="theme-color" content="#F4F1EA">
+<meta property="og:type" content="website"><meta property="og:url" content="https://sergent.co/"><meta property="og:title" content="Your ERP should set itself up."><meta property="og:description" content="Sergent’s AI agents build your ERP around the way you work and test it. People approve it before it goes live."><meta property="og:image" content="https://sergent.co/share.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* One drawing, six sentences. Tangled threads come out as a smooth ribbon, ink to coral like the logo. */
+:root{--ink:#1B191E;--cream:#F4F1EA}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;color-scheme:light;background:var(--cream);color:var(--ink);font:18px/1.5 Geist,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3,p{margin:0}a{color:inherit}
+header{position:fixed;inset:0 0 auto;z-index:3;display:flex;align-items:center;justify-content:space-between;padding:20px max(20px,3.500vw)}
+header img{display:block;width:112px;height:auto}
+.pill{display:inline-flex;align-items:center;min-height:50px;padding:0 28px;border-radius:99px;background:var(--ink);color:var(--cream);font-weight:500;font-size:17px;text-decoration:none}
+.pill:hover{background:#3B3640}header .pill{min-height:44px;padding-inline:22px;font-size:16px}
+:focus-visible{outline:2px solid var(--ink);outline-offset:4px}
+#trip{height:660vh}
+#stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.ch{position:absolute;inset:0;padding:clamp(96px,14.500vh,150px) 20px 0;text-align:center;display:flex;flex-direction:column;align-items:center;opacity:0;visibility:hidden}
+#c0{opacity:1;visibility:visible}
+h1,h2{font-weight:500;letter-spacing:-.05em;line-height:1;text-wrap:balance;font-size:clamp(42px,min(6.900vw,11.500vh),108px);max-width:12em}
+.ch>p{margin-top:clamp(16px,2.600vh,26px);font-size:clamp(18px,1.550vw,22px);line-height:1.45;max-width:35em;text-wrap:balance}
+.act{display:flex;flex-wrap:wrap;gap:10px 26px;justify-content:center;align-items:center;margin-top:clamp(20px,3.200vh,34px)}
+.act a:not(.pill){padding-block:12px;font-weight:500;text-underline-offset:5px}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,64px);margin-top:clamp(26px,4.500vh,48px);max-width:1040px;text-align:left}
+.three h3{font-size:clamp(20px,1.800vw,25px);font-weight:600;letter-spacing:-.025em;line-height:1.2}.three p{margin-top:6px;font-size:17px;line-height:1.45;text-wrap:pretty}
+#yes{position:absolute;left:50%;top:79%;transform:translate(-50%,-50%);border:0;cursor:pointer;font-family:inherit;min-width:148px;justify-content:center;transition:background .4s,color .4s}#yes[aria-pressed=true]{background:#FF6B57;color:var(--ink)}
+@media(max-width:700px){#yes{top:76.9%}}
+.foot{position:absolute;inset:auto 0 0;display:flex;flex-wrap:wrap;gap:4px 24px;justify-content:space-between;padding:20px max(20px,3.500vw);font-size:14px;line-height:1.4;text-align:left}
+#c5 .foot{max-width:none;margin:0;font-size:14px}
+@media(max-width:700px){.ch{padding-top:104px}.three{grid-template-columns:minmax(0,1fr);gap:14px;text-align:center}.three p{margin-top:2px;font-size:16px}header img{width:100px}.foot{justify-content:center;text-align:center}}
+</style></head><body>
+<header><a href="#trip" aria-label="Sergent, back to the start"><img src="logo.png" alt="Sergent" width="840" height="215"></a><a class="pill" href="mailto:hello@sergent.co">Talk to us</a></header>
+<main id="trip"><div id="stage"><canvas id="field" aria-hidden="true"></canvas>
+<section class="ch" id="c0"><h1>Your ERP should set itself up.</h1><p>Sergent’s AI agents build it around the way you work and test it. People approve it before it goes live.</p><div class="act"><a class="pill" href="mailto:hello@sergent.co">Talk to us</a></div></section>
+<section class="ch" id="c1"><h2>Today, that takes months and a lot of luck.</h2><p>An ERP runs a company’s orders, stock and money. Yet more than 70% of recent projects are expected to miss part of their business case. <a href="https://www.gartner.com/en/information-technology/insights/what-it-leaders-must-do-to-avoid-disappointing-erp-initiatives">Gartner, for 2027</a></p></section>
+<section class="ch" id="c2"><h2>Sergent brings it into line.</h2><div class="three"><div><h3>It builds</h3><p>Agents read what your business needs and set up the system in a safe copy.</p></div><div><h3>It checks</h3><p>They run everyday orders through it and fix what’s out of place.</p></div><div><h3>It asks</h3><p>They bring the results to a person, and wait for an answer.</p></div></div></section>
+<section class="ch" id="c3"><h2>Nothing goes live without a human yes.</h2><p>We go through the results with your team. You approve them, or you send them back.</p><button class="pill" id="yes" type="button" aria-pressed="false">Approve</button></section>
+<section class="ch" id="c4"><h2>First the warehouse. Then the whole company.</h2><p>Sergent can already set up and test a warehouse on Odoo. Sales, purchasing and finance come next, and then other ERPs.</p></section>
+<section class="ch" id="c5"><h2>Let’s set yours up.</h2><p>Founded by Dakshin Bharathi, after three years at Odoo working with more than 250 implementation partners.</p><div class="act"><a class="pill" href="mailto:hello@sergent.co">Talk to us</a><a href="mailto:hello@sergent.co">hello@sergent.co</a></div><p class="foot"><span>© 2026 Sergent, San Francisco</span><span>Sergent is short for service agent</span></p></section>
+</div></main>
+<script>{
+const cv=document.getElementById('field'),g=cv.getContext('2d'),trip=document.getElementById('trip'),chs=[...document.querySelectorAll('.ch')];
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches,TAU=Math.PI*2;
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),sm=(x,a,b)=>{const t=cl((x-a)/(b-a));return t*t*(3-2*t)},mix=(a,b,t)=>a+(b-a)*t;
+// One row per message. m: where the tangle ends, across the screen. y: middle of the ribbon. s0,s1: its width at the left and right. c: curve. f: fold. e: where ink has turned to coral. n: how tightly it gathers at the approval button
+const K=[
+{m:.42,y:.805,s0:.24,s1:.31,c:.055,f:1,e:.62,a:.62,n:0},
+{m:1.50,y:.79,s0:.30,s1:.30,c:.02,f:.5,e:2.6,a:.50,n:0},
+{m:.38,y:.785,s0:.24,s1:.27,c:.04,f:1,e:.72,a:.62,n:0},
+{m:-.5,y:.79,s0:.27,s1:.27,c:0,f:0,e:.52,a:.66,n:1},
+{m:-.5,y:.80,s0:.012,s1:.52,c:.0,f:0,e:.10,a:.80,n:0},
+{m:-.5,y:.765,s0:.25,s1:.25,c:.035,f:1,e:-.4,a:.80,n:0}];
+let w=0,h=0,P=0,run=false,L=[],born=0,yes=0,flow=0;const btn=document.getElementById('yes');
+const build=()=>{const n=w<700?72:120;L=[...Array(n)].map((_,i)=>{const r=k=>{const s=Math.sin(i*127.1+k*311.7)*43758.5453;return s-Math.floor(s)};return{v:i/(n-1)-.5,p:r(1)*TAU,q:r(2)*TAU,a:2.2+r(3)*2.6,b:1.8+r(4)*3,r:.45+r(5)*.62,s:r(6)-.5,d:r(7)}})};
+const size=()=>{const d=Math.min(2,devicePixelRatio||1);w=cv.clientWidth;h=cv.clientHeight;cv.width=w*d;cv.height=h*d;g.setTransform(d,0,0,d,0,0);build();wake()};
+const read=()=>{P=cl(scrollY/Math.max(1,trip.offsetHeight-innerHeight))*(K.length-1);chs.forEach((c,i)=>{const o=1-sm(Math.abs(P-i),.34,.48);c.style.opacity=o;c.style.visibility=o>.02?'visible':'hidden';c.style.transform=calm?'':`translateY(${(i-P)*46}px)`});wake()};
+const draw=T=>{const i=Math.min(K.length-2,Math.floor(P)),t=sm(P-i,.12,.88),s={};for(const k in K[0])s[k]=mix(K[i][k],K[i+1][k],t);
+if(w<700)s.y=mix(s.y,.755,.6)+.055*Math.max(0,1-Math.abs(P-2));
+const open=calm?1:sm(T-born,0,2.4);s.m=mix(1.5,s.m,P<1?open:1);s.e=mix(2.6,s.e,P<1?open:1);
+g.clearRect(0,0,w,h);const q=g.createLinearGradient(0,0,w,0),e0=cl(s.e-mix(.34,.03,s.n)),e1=cl(s.e+.06),ink='#26212A',cor='#FF6249';
+q.addColorStop(0,s.e<.0?cor:ink);if(s.e<1.3){q.addColorStop(e0,s.e<.0?cor:ink);q.addColorStop(Math.max(e0,mix(e0,e1,.5)),s.e<0?cor:'#8E433F');q.addColorStop(e1,cor)}q.addColorStop(1,s.e<1?cor:ink);
+const rv=mix(flow,1,sm(Math.abs(P-3),.12,.5));g.strokeStyle=q;g.globalAlpha=s.a;g.lineWidth=w<700?.8:1;g.lineJoin='round';
+const N=w<700?110:190,ry=h*(w<700?.125:.155),rx=w<700?w*.32:w*.17;
+const cut=w*(.5+.56*rv),all=()=>{for(const l of L){g.beginPath();for(let j=0;j<=N;j++){const u=-.06+1.12*j/N,tw=s.f*(1.35*Math.sin(u*4.6+2.2+T*.13)+.25+l.v*.9);
+const sp=mix(s.s0,s.s1,sm(u,0,1))*h*(1-s.n*.93*Math.exp(-(((u-.5)/.17)**2))),ox=u*w,oy=s.y*h+Math.sin(u*TAU*.8+1.1+T*.12)*s.c*h+l.v*sp*Math.cos(tw)+Math.sin(l.v*4+u*5+T*.17)*s.f*h*.03;
+let x=ox,y=oy;const edge=s.m+l.s*.2,M=1-sm(u,edge-.24,edge+.12);
+if(M>0){const k=u*TAU,kx=u*w*.72+w*.09+Math.sin(k*l.a+l.p+T*.10)*rx*l.r,ky=s.y*h+(Math.sin(k*l.b+l.q-T*.08)*.72+Math.sin(k*1.300+l.p)*.34)*ry*(l.r+.25);x=mix(ox,kx,M);y=mix(oy,ky,M)}
+j?g.lineTo(x,y):g.moveTo(x,y)}g.stroke()}};if(rv>.995)all();else{g.save();g.beginPath();g.rect(0,0,cut,h);g.clip();all();g.restore();g.save();g.beginPath();g.rect(cut,0,w-cut,h);g.clip();g.globalAlpha=.1;g.strokeStyle=ink;all();g.restore()}g.globalAlpha=1};
+const loop=now=>{const T=now/1000;born=born||T+.15;flow=calm?yes:flow+(yes-flow)*.045;draw(calm?0:T);if(!calm&&!document.hidden)requestAnimationFrame(loop);else run=false};
+const wake=()=>{if(!run&&w){run=true;requestAnimationFrame(loop)}};
+addEventListener('scroll',read,{passive:true});addEventListener('resize',()=>{size();read()});document.addEventListener('visibilitychange',wake);
+btn.onclick=()=>{yes=1-yes;btn.setAttribute('aria-pressed',!!yes);btn.textContent=yes?'Approved':'Approve';wake()};
+size();read();
+}</script></body></html>
